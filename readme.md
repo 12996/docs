@@ -1,7 +1,18 @@
-  | `docs/prd/` | 需求真相源，记录要做什么、为什么、验收标准 |
-  | `docs/project/` | 技术真相源，记录架构、API、数据模型、部署运维 |
-  | `docs/rules/` | 硬约束，AI 和开发都必须遵守 |
-  | `docs/templates/` | 文档模板，保证 PRD、issue、测试计划、交接文档格式一致 |
-  | `docs/memories/` | AI 长期记忆，记录稳定经验、项目风格、历史坑位 |
-  | `docs/issues/` | 项目错误、缺陷、风险、排查过程 |
-  | `docs/work/` | 工作记录、任务交接、阶段总结 |
+# docs
+
+面向 AI 协作的文档与提示词资产仓库。
+
+## 当前入口
+
+- `docs/README.md`：文档总入口。
+- `docs/rules/prompt-management-rules.md`：提示词资产管理规则。
+- `docs/templates/prompts/README.md`：提示词索引。
+- `docs/memories/prompt-library-notes.md`：整理来源与后续建议。
+- `docs/work/handoff.md`：当前交接记录。
+
+## 当前已收录的提示词方向
+
+- 全局协作提示词
+- 开发执行提示词
+- AI 项目 Harness 提示词
+- 前端验收提示词
